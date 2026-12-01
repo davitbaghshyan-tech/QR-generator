@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+  <h1>QR Code Generator</h1>
+  <div class="qr-card">
+    <input type="text" id="qr-text" placeholder="🔗 Enter text or URL" />
+
+    <select id="qr-size">
+      <option value="128">Small (128px)</option>
+      <option value="256" selected>Medium (256px)</option>
+      <option value="512">Large (512px)</option>
+    </select>
+
+    <select id="color-theme">
+      <option value="black-white">Black / White</option>
+      <option value="red-yellow">Red / Yellow</option>
+      <option value="navy-lightblue">Navy / Light Blue</option>
+      <option value="purple-lavender">Purple / Lavender</option>
+      <option value="darkgreen-mint">Dark Green / Mint</option>
+      <option value="maroon-beige">Maroon / Beige</option>
+    </select>
+
+    <div class="buttons">
+      <button id="generate-btn">✨ Generate QR</button>
+      <button id="download-btn">⬇️ Download</button>
+      <button id="toggle-theme-btn">🌓 Toggle Theme</button>
+    </div>
+
+    <div id="loader" class="loader"></div>
+
+    <div class="qr-display">
+      <div id="scan-text">Scan Me!</div>
+      <div id="qr-container"></div>
+    </div>
+
+    <label id="not-robot-label">
+      <input type="checkbox" id="not-robot" />
+      I am not a robot 🤖
+    </label>
+  </div>
+
+  
+
+<div id="history-container">
+  <h3>📜 History</h3>
+  <ul id="history-list"></ul>
+</div>
+
+
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
